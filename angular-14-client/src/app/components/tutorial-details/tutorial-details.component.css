@@ -1,0 +1,28 @@
+.edit-form, .tutorial-view {
+  max-width: 700px;
+  margin: 50px auto;
+  background-color: #eef2f7;  /* Fond doux style bibliothèque */
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+.edit-form h2, .tutorial-view h2 {
+  font-weight: 700;
+}
+
+.form-control-lg {
+  font-size: 1.1rem;
+}
+
+.btn {
+  min-width: 120px;
+}
+
+p {
+  font-size: 1rem;
+}
+
+.badge {
+  font-size: 1rem;
+}

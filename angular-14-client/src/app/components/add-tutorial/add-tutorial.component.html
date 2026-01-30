@@ -1,0 +1,64 @@
+<div class="submit-form p-5 rounded shadow-lg" style="max-width: 700px; background-color: #eef2f7; margin: 50px auto;">
+  <div *ngIf="!submitted">
+    <h2 class="mb-4 text-center text-primary">Add a New Book</h2>
+
+    <!-- Title -->
+    <div class="mb-4">
+      <label for="title" class="form-label fw-bold">Book Title <span class="text-danger">*</span></label>
+      <input
+        type="text"
+        class="form-control form-control-lg"
+        id="title"
+        required
+        placeholder="Enter book title"
+        [(ngModel)]="tutorial.title"
+        name="title"
+      />
+    </div>
+
+    <!-- Description -->
+    <div class="mb-4">
+      <label for="description" class="form-label fw-bold">Description <span class="text-danger">*</span></label>
+      <textarea
+        class="form-control form-control-lg"
+        id="description"
+        rows="5"
+        required
+        placeholder="Enter book description"
+        [(ngModel)]="tutorial.description"
+        name="description"
+      ></textarea>
+    </div>
+
+    <!-- Published Checkbox -->
+    <div class="form-check mb-4">
+      <input
+        type="checkbox"
+        class="form-check-input"
+        id="published"
+        [(ngModel)]="tutorial.published"
+        name="published"
+      />
+      <label class="form-check-label fw-bold" for="published">Published</label>
+    </div>
+
+    <!-- Submit Button -->
+    <button
+      (click)="saveTutorial()"
+      class="btn btn-primary w-100 btn-lg d-flex align-items-center justify-content-center"
+      style="background-color: #007bff; border-color: #007bff;"
+    >
+      <i class="bi bi-book me-2"></i> Add Book
+    </button>
+  </div>
+
+  <div *ngIf="submitted" class="text-center mt-4">
+    <div class="alert alert-success d-flex align-items-center justify-content-center">
+      <i class="bi bi-check-circle-fill me-2"></i>
+      <span>Book was added successfully!</span>
+    </div>
+    <button class="btn btn-secondary mt-3 btn-lg" (click)="newTutorial()">
+      <i class="bi bi-plus-circle me-2"></i> Add Another Book
+    </button>
+  </div>
+</div>

@@ -1,0 +1,20 @@
+/* Navbar personnalisé */
+.navbar {
+  border-radius: 0 0 15px 15px;
+}
+
+/* Liens actifs */
+.nav-link.active {
+  font-weight: bold;
+  color: #ffd700 !important; /* couleur or pour le lien actif */
+}
+
+/* Conteneur principal */
+.container {
+  max-width: 1200px;
+}
+
+/* Ajouter un peu de padding pour le contenu */
+.mt-4 {
+  margin-top: 2rem !important;
+}

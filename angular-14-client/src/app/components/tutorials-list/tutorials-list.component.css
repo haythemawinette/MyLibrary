@@ -1,0 +1,28 @@
+/* Carte plus grande et moderne */
+.book-card {
+  min-height: 250px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  border-radius: 15px;
+}
+
+.book-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Truncate description */
+.card-text.text-truncate {
+  max-height: 4.8em; /* environ 3 lignes */
+  overflow: hidden;
+}
+
+/* Carte active */
+.card.border-primary {
+  border-width: 3px !important;
+}
+
+/* Badges */
+.badge {
+  font-size: 0.95rem;
+  padding: 0.5em 0.75em;
+}
